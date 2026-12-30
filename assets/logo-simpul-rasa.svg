@@ -1,0 +1,16 @@
+<svg width="40" height="40" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Simpul Rasa">
+  <defs>
+    <linearGradient id="sr-coral" x1="15" y1="20" x2="75" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A90" />
+      <stop offset="100%" stop-color="#F25B7A" />
+    </linearGradient>
+    <linearGradient id="sr-violet" x1="45" y1="22" x2="105" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A7BFF" />
+      <stop offset="100%" stop-color="#6F56E8" />
+    </linearGradient>
+  </defs>
+  <path d="M60 36C51 24 31 24 22 37C13 50 18 68 32 81L58 104C59.2 105.1 60.8 105.1 62 104L74 93" stroke="url(#sr-coral)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M60 36C69 24 89 24 98 37C107 50 102 68 88 81L62 104" stroke="url(#sr-violet)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M44 64C44 53 54 46 65 49C75 52 79 64 73 73C68 80 57 81 51 75" stroke="url(#sr-violet)" stroke-width="12" stroke-linecap="round" />
+  <path d="M68 53C73 58 72 68 65 73C58 77 49 74 47 67" stroke="url(#sr-coral)" stroke-width="10" stroke-linecap="round" />
+</svg>
